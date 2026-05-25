@@ -1,0 +1,111 @@
+<mxfile host="65bd71144e">
+    <diagram name="Page-1" id="qWMJ-9Q9zgxpYKSxrIOz">
+        <mxGraphModel dx="2182" dy="1948" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="GQ3e0s0raGUoi1qLP6Ks-52" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=#23445d;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" parent="1" vertex="1">
+                    <mxGeometry x="-540" y="-10" width="1250" height="450" as="geometry"/>
+                </mxCell>
+                <mxCell id="GQ3e0s0raGUoi1qLP6Ks-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" parent="1" source="GQ3e0s0raGUoi1qLP6Ks-1" target="GQ3e0s0raGUoi1qLP6Ks-4" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-130" y="130"/>
+                            <mxPoint x="-130" y="130"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="GQ3e0s0raGUoi1qLP6Ks-1" value="Admin" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fad9d5;strokeColor=#ae4132;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" parent="1" vertex="1">
+                    <mxGeometry x="-270" y="110" width="130" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="GQ3e0s0raGUoi1qLP6Ks-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#ffcccc;strokeColor=#36393d;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" parent="1" source="GQ3e0s0raGUoi1qLP6Ks-4" target="GQ3e0s0raGUoi1qLP6Ks-8" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="190" y="130"/>
+                            <mxPoint x="190" y="130"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="GQ3e0s0raGUoi1qLP6Ks-44" value="venues have many Screens&lt;div&gt;or Auditoriums&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];movable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" parent="GQ3e0s0raGUoi1qLP6Ks-43" connectable="0" vertex="1">
+                    <mxGeometry y="2" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="GQ3e0s0raGUoi1qLP6Ks-4" value="Theatres/Venues" style="ellipse;whiteSpace=wrap;html=1;fillColor=#b0e3e6;strokeColor=#0e8088;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" parent="1" vertex="1">
+                    <mxGeometry x="-90" y="110" width="130" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="GQ3e0s0raGUoi1qLP6Ks-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="GQ3e0s0raGUoi1qLP6Ks-8" target="GQ3e0s0raGUoi1qLP6Ks-18" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="385" y="260" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="GQ3e0s0raGUoi1qLP6Ks-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" parent="1" source="GQ3e0s0raGUoi1qLP6Ks-8" target="GQ3e0s0raGUoi1qLP6Ks-16" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="GQ3e0s0raGUoi1qLP6Ks-8" value="Screens/&lt;div&gt;Auditoriums&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" parent="1" vertex="1">
+                    <mxGeometry x="330" y="110" width="130" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="GQ3e0s0raGUoi1qLP6Ks-9" value="Users" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d0cee2;strokeColor=#56517e;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" parent="1" vertex="1">
+                    <mxGeometry x="-450" y="10" width="130" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="GQ3e0s0raGUoi1qLP6Ks-10" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.662;exitY=0.988;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitPerimeter=0;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" parent="1" source="GQ3e0s0raGUoi1qLP6Ks-9" target="GQ3e0s0raGUoi1qLP6Ks-1" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="200" y="510" as="sourcePoint"/>
+                        <mxPoint x="250" y="460" as="targetPoint"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="GQ3e0s0raGUoi1qLP6Ks-11" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.3;exitY=1.05;exitDx=0;exitDy=0;exitPerimeter=0;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" parent="1" source="GQ3e0s0raGUoi1qLP6Ks-9" target="GQ3e0s0raGUoi1qLP6Ks-12" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="200" y="510" as="sourcePoint"/>
+                        <mxPoint x="-215" y="250" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="GQ3e0s0raGUoi1qLP6Ks-12" value="Customers" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fad9d5;strokeColor=#ae4132;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" parent="1" vertex="1">
+                    <mxGeometry x="-530" y="110" width="130" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="GQ3e0s0raGUoi1qLP6Ks-16" value="Events like Movies,&lt;div&gt;Plays and Concerts&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" parent="1" vertex="1">
+                    <mxGeometry x="540" y="102.5" width="130" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="GQ3e0s0raGUoi1qLP6Ks-18" value="Have Seats" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" parent="1" vertex="1">
+                    <mxGeometry x="347.5" y="230" width="95" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="GQ3e0s0raGUoi1qLP6Ks-26" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.554;entryY=0.973;entryDx=0;entryDy=0;entryPerimeter=0;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" parent="1" source="GQ3e0s0raGUoi1qLP6Ks-18" target="GQ3e0s0raGUoi1qLP6Ks-16" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="612" y="255"/>
+                        </Array>
+                        <mxPoint x="434.5" y="255" as="sourcePoint"/>
+                        <mxPoint x="567" y="200" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="GQ3e0s0raGUoi1qLP6Ks-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.047;entryY=0.64;entryDx=0;entryDy=0;entryPerimeter=0;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" parent="1" source="GQ3e0s0raGUoi1qLP6Ks-12" target="GQ3e0s0raGUoi1qLP6Ks-18" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-455" y="240"/>
+                            <mxPoint x="330" y="240"/>
+                            <mxPoint x="330" y="262"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="GQ3e0s0raGUoi1qLP6Ks-29" value="One Customer can&lt;div&gt;book one seat for many events&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];movable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" parent="GQ3e0s0raGUoi1qLP6Ks-28" connectable="0" vertex="1">
+                    <mxGeometry x="-0.1821" y="1" relative="1" as="geometry">
+                        <mxPoint x="-35" y="1" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="GQ3e0s0raGUoi1qLP6Ks-33" value="" style="swimlane;startSize=0;" parent="1" vertex="1">
+                    <mxGeometry x="-295" y="220" width="180" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="GQ3e0s0raGUoi1qLP6Ks-45" value="" style="swimlane;startSize=0;fillColor=#ffcccc;strokeColor=#36393d;" parent="1" vertex="1">
+                    <mxGeometry x="90" y="110" width="200" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="GQ3e0s0raGUoi1qLP6Ks-49" value="One to Many" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+                    <mxGeometry x="160" y="80" width="80" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="2" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Customer to Seat - One to one&lt;/span&gt;&lt;div style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251);&quot;&gt;&lt;br style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251);&quot;&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251);&quot;&gt;Seat to Customer - One to one&lt;/div&gt;&lt;div style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251);&quot;&gt;&lt;br style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251);&quot;&gt;Customer to Event - One to many at one time&lt;br style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251);&quot;&gt;&lt;br style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251);&quot;&gt;Event to Customer&amp;nbsp; - One to Many&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" parent="1" vertex="1">
+                    <mxGeometry x="-360" y="280" width="310" height="140" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

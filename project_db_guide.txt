@@ -1,0 +1,35 @@
+1) Write 2-3 Lines describing the database that help us define the purpose of the database, what it is storing, what is its goal and what is describes at a high level.
+
+2)Understand its scope, understand what is stores, what should be included and what should be removed
+
+3)Think Conceptually, Understand what is database storing and how it'll be used.
+
+4) Look at the description of database and highlight the nouns occurring in the description
+
+5)In the database nouns are words that'll represent the real life entities and will be the tables that we will need in the database
+
+6) Once you have these nouns, figure what all information about these nouns do we need to make sense of things
+
+7) This information will determine the columns we will need in each table
+
+8)Understand how each noun and its information is related to another noun and its information. This will help understand relationship between tables
+
+9)Using the relationship we just determined we can relate tables with one another using foreign keys
+
+10)CREATE TABLE users(id INT PRIMARY KEY AUTO_INCREMENT,
+                     name VARCHAR(50), 
+                     email VARCHAR(125), 
+                     addr VARCHAR(125),
+                     password VARCHAR(150), 
+                     role VARCHAR(25), 
+                     CONSTRAINT chk_role CHECK (role IN ("ADMIN", "VENDOR", "CUSTOMER")));
+
+11) mysql> CREATE TABLE venue(id INT PRIMARY KEY AUTO_INCREMENT, 
+                              name VARCHAR(125), 
+                              type VARCHAR(50), 
+                              no_of_seats INT, 
+                              isParkingAvailable BOOLEAN, 
+                              isRefreshmentsAvailable BOOLEAN, 
+                              areFacilitiesAvailable BOOLEAN);
+Query OK, 0 rows affected (0.239 sec)
+

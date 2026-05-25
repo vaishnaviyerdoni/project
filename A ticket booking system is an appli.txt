@@ -1,0 +1,20 @@
+A ticket booking system is an application that will aim to simplify how people access and secure ticket for events like movies, plays, concerts and many more
+The system we are developing aims to  create a smooth, organized and dependable way for uses to book a seat for an event and enjoy with their friends and family
+
+Now, I'll explain the Requirements of out system, The requirements can be categorized into two types
+Functional and Non functional
+
+
+The CAP theorem states that a distributed data store can only provide two of three guarantees: Consistency (all nodes see the same data simultaneously), Availability (every request gets a response), and Partition Tolerance (system operates despite network failures
+
+For Our System, the approach we are trying to implement is that --
+
+In Microservices, an application is divided into independent services that communicate over a network like REST or feign
+
+Venue represents a physical location where a event will be held
+Event table represents an actual event that will streamed at a venue, event could be a movie, theatre, or plays
+
+User Mana
+
+
+Yogesh.kolhe@sunbeaminfo.com
